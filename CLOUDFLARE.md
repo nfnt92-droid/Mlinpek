@@ -39,7 +39,7 @@ Obrasci šalju podatke Cloudflare funkciji `functions/api/forma.ts`, koja ih pro
 | `RESEND_API_KEY` | `re_…` | tip **Secret** |
 | `FORM_FROM` | `Mlinpek web <web@mlinpek.ba>` | adresa na potvrđenoj domeni |
 | `FORM_TO` | `mlinpek@bih.net.ba` | primatelj upita; više adresa odvojite zarezom |
-| `FORM_TO_JOBS` | `druga.adresa@mlinpek.ba` | **druga** adresa za prijave za posao (kad bude poznata). Prva je ugrađena u kod: `rusmir.alibegovic@mlinpek.ba`. Dok `FORM_TO_JOBS` nije postavljen, druga adresa je `pravna.sluzba@mlinpek.ba`. |
+| `FORM_TO_JOBS` | — | neobavezno: dodatne adrese za zapošljavanje. Prijave za posao i upiti „Zapošljavanje” uvijek idu na `pravna.sluzba@mlinpek.ba` i `rusmir.alibegovic@mlinpek.ba`; opći i ostali upiti na `FORM_TO`, a bez nje na `mlinpek@bih.net.ba`. |
 
 3. **Retry deployment** (ili novi push) da se varijable primijene. Pošaljite probni upit i probnu prijavu.
 

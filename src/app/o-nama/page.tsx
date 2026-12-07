@@ -59,7 +59,7 @@ export default function ONamaPage() {
           </>
         }
         lede={<p>Mlin, pekarska proizvodnja i pekare dio su iste cjeline. Kada je cijeli put u jednim rukama, kvaliteta se ne prepušta slučaju.</p>}
-        photo="prod-hall-mlinpek"
+        photo="mill-painting"
       />
 
       {/* Story — the client's text "Tekst za rubriku O NAMA" (typographic fixes only) */}
@@ -133,7 +133,7 @@ export default function ONamaPage() {
 
       <Section tone="ivory" labelledBy="mlin-title">
         <div className="space-y-24 md:space-y-36">
-          <Chapter id="mlin" label="Naš mlin" title="Brašno koje sami meljemo." photo="mill-painting" facts={MILL_FACTS}>
+          <Chapter id="mlin" label="Naš mlin" title="Brašno koje sami meljemo." photo="prod-hall-mlinpek" facts={MILL_FACTS}>
             <p>
               Zrno se prije mljevenja čisti i provjerava, a mljevenje se vodi kontrolirano, serija za serijom. Tako nastaje brašno
               ujednačene kvalitete — isto ono koje koriste naši pekari.
