@@ -26,6 +26,13 @@ export interface PhotoSlot {
 
 export const PHOTOS = {
   // ── homepage / manifest
+  // ── Novosti: posjeta Vlade SBK (client, 7. 12. 2026)
+  "news-vlada-sbk-1": { brief: "Predstavnici Vlade SBK i Mlinpeka ispred pogona", alt: "Zajednička fotografija predstavnika Vlade Srednjobosanskog kantona i Mlinpeka ispred pogona u Bugojnu", tone: "linen", focal: [50, 55] },
+  "news-vlada-sbk-3": { brief: "Obilazak kruga tvornice", alt: "Predstavnici Vlade SBK u zaštitnim kutama obilaze krug Mlinpekova pogona", tone: "linen", focal: [50, 40] },
+  "news-vlada-sbk-4": { brief: "Razgovor u pekarskoj proizvodnji", alt: "Razgovor gostiju i domaćina u Mlinpekovoj pekarskoj proizvodnji", tone: "linen", focal: [55, 40] },
+  "news-vlada-sbk-6": { brief: "Obilazak proizvodne hale", alt: "Gosti u zaštitnim kutama obilaze proizvodnu halu s miješalicama", tone: "linen", focal: [50, 40] },
+  "news-vlada-sbk-7": { brief: "Predstavljanje pogona gostima", alt: "Domaćin predstavlja pogon gostima tijekom posjete", tone: "linen", focal: [45, 35] },
+
   "manifest-wheat": { brief: "Zlatni klas pšenice na tamnoj pozadini sa svjetlom", alt: "Zlatni klas pšenice izbliza na tamnoj pozadini, obasjan toplim svjetlom", tone: "crust", focal: [66, 50] },
   "manifest-grain": { brief: "Zrno pšenice na dlanu, bočno jutarnje svjetlo", alt: "Ruke drže zrele klasove pšenice u polju, toplo popodnevno svjetlo", tone: "wheat", focal: [50, 55] },
 

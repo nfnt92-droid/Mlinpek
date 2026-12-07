@@ -376,6 +376,81 @@
     "source": "Dostavio naručitelj (mapa Mlinpek, 18. 11. 2026): IMG_1377.JPG",
     "license": "Materijal naručitelja"
   },
+  "news-vlada-sbk-1": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQBACdASoYABIAPu1mqk2ppaQsMAgBgB2JZwDA3CHNhiNzW4GrpALcLZ63I4AA8afLMTRsnLu/UTclCWwhIPgPE0fQA+bnZJFTiHkNFJwH9IQFAAA=",
+    "credit": "Mlinpek",
+    "temporary": false,
+    "source": "Dostavio naručitelj (Rusmir Alibegović, e-mail 7. 12. 2026): Vlada 1.jpg",
+    "license": "Materijal naručitelja"
+  },
+  "news-vlada-sbk-3": {
+    "w": 1616,
+    "h": 1080,
+    "widths": [
+      640,
+      960,
+      1280,
+      1616
+    ],
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1mqk2ppaQiMAgBMB2JZQDA3CGqW58kO8WyfUwAAP7oz7y43cg+l9182XY8+wXs5k8OYoT66QGWcDKy0AMdnxf6ulvs2h8XzItmcO0E/4j4jQAA",
+    "credit": "Mlinpek",
+    "temporary": false,
+    "source": "Dostavio naručitelj (Rusmir Alibegović, e-mail 7. 12. 2026): Vlada 3.JPG",
+    "license": "Materijal naručitelja"
+  },
+  "news-vlada-sbk-4": {
+    "w": 1616,
+    "h": 1080,
+    "widths": [
+      640,
+      960,
+      1280,
+      1616
+    ],
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYABAAPu1kqk4ppaQiMAgBMB2JZQCw7CB48494BXlm83EGyAD2jgIHo4b4GUqoKkaaIHohiYRylpDzo3lJDqVUi95WlyXMjP58n3EJZ3l4KPQAAAA=",
+    "credit": "Mlinpek",
+    "temporary": false,
+    "source": "Dostavio naručitelj (Rusmir Alibegović, e-mail 7. 12. 2026): Vlada 4.JPG",
+    "license": "Materijal naručitelja"
+  },
+  "news-vlada-sbk-6": {
+    "w": 1616,
+    "h": 1080,
+    "widths": [
+      640,
+      960,
+      1280,
+      1616
+    ],
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYABAAPu1kq04ppaQiMAgBMB2JYwAAKzSo0EwZwsAbsAD7YF/amFavZz+526HtFh86MjFtn0HxH86o8gV/PgmMzl+cxLg6vpzJp9fa1b4N5y9MqAA=",
+    "credit": "Mlinpek",
+    "temporary": false,
+    "source": "Dostavio naručitelj (Rusmir Alibegović, e-mail 7. 12. 2026): Vlada 6.JPG",
+    "license": "Materijal naručitelja"
+  },
+  "news-vlada-sbk-7": {
+    "w": 1616,
+    "h": 1080,
+    "widths": [
+      640,
+      960,
+      1280,
+      1616
+    ],
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoYABAAPu1kq04ppaQiMAgBMB2JZQC2yCG/Qd4darCyV68/XQAA+5xTaQ/d18j0mmcFizUednl/0B4EMHVeIQ1ByArYbVQdvqUD2QO8xKg6N2YOLyXbZaKJt2Ao6YH/uAA=",
+    "credit": "Mlinpek",
+    "temporary": false,
+    "source": "Dostavio naručitelj (Rusmir Alibegović, e-mail 7. 12. 2026): Vlada 7.JPG",
+    "license": "Materijal naručitelja"
+  },
   "p-bakin-kruh": {
     "w": 1920,
     "h": 1280,
