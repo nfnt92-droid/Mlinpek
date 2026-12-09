@@ -9,7 +9,7 @@
  */
 const GENERAL_TO = ['mlinpek@bih.net.ba'];
 const JOBS_TO = ['pravna.sluzba@mlinpek.ba', 'rusmir.alibegovic@mlinpek.ba'];
-const FROM = 'Mlinpek web <web@mlinpek.ba>';
+const FROM = 'Mlinpek web <info@mlinpek.ba>';
 const FORMS = ['kontakt', 'prijava-posao'];
 const MAX_BODY = 40000;
 
@@ -79,6 +79,6 @@ $headers = [
 $email = $data['email'] ?? '';
 if ($email !== '' && filter_var($email, FILTER_VALIDATE_EMAIL)) $headers[] = 'Reply-To: ' . clean_header($email);
 
-$ok = mail(implode(', ', $to), mime_header($subject), $text, implode("\r\n", $headers), '-f web@mlinpek.ba');
+$ok = mail(implode(', ', $to), mime_header($subject), $text, implode("\r\n", $headers), '-f info@mlinpek.ba');
 if (!$ok) out(502, ['ok' => false, 'error' => 'send_failed']);
 out(200, ['ok' => true]);
